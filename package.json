@@ -1,0 +1,11 @@
+{
+  "name": "expim-analytics",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./apps/*\" run dev",
+    "build": "pnpm -r --filter \"./apps/*\" run build",
+    "start": "pnpm -r --parallel --filter \"./apps/*\" run start",
+    "test": "pnpm --filter @expim/api test"
+  }
+}

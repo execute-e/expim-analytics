@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+apps/api/data/
+.env*
+
+# Рабочие файлы, не для репозитория
+/plan.md
+CLAUDE.md
+AGENTS.md
